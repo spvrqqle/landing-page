@@ -36,3 +36,58 @@ li {
 .header-logo {
     font-weight: 700;
 }
+
+.hero-section {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 130px;
+    padding-bottom: 130px;
+}
+
+.hero-title{
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-text {
+    width: 420px;
+}
+
+.hero-img {
+    background-color: rgba(229, 231, 235, 0.3);
+    width: 500px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-btn {
+    padding: 8px 32px;
+    border-radius: 8px;
+    border: none;
+    background-color: #3882f6;
+    color: #f9faf8;
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+.quote-section {
+    background-color: #e5e7eb;
+}
+
+.quote-section-img-container {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.img-container {
+    width: 180px;
+    text-align: center;
+    color: rgba(31, 41, 55,0.7);
+}
