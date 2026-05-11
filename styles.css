@@ -153,3 +153,12 @@ li {
     font-size: 18px;
     margin-top: 12px;   
 }
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background-color: #1f2937;
+    color: #e5e7eb;
+}
