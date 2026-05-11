@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma;
+    font-size: 18px;
+}
+
+header, .hero-section, .quote-section {
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+header {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+ul {
+    padding: 0;
+    display: flex;
+    gap: 24px;
+}
+
+li {
+    list-style-type: none;
+}
+
+.header-logo {
+    font-weight: 700;
+}
